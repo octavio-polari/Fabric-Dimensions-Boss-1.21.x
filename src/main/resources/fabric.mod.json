@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "dimensions-boss-mod",
+	"version": "${version}",
+	"name": "Dimension's Boss Mod",
+	"description": "Dimension's Boss Mod by <name> team",
+	"authors": [
+		"tavyzin",
+        "Phyrie"
+	],
+	"contact": {
+		"homepage": "mailto:octavio.polari@gmail.com",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/dimensions-boss-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.tavin.dimensionsmod.DimensionsBossMod"
+		],
+		"fabric-datagen": [
+			"net.tavin.dimensionsmod.DimensionsBossModDataGenerator"
+		],
+      "client": [
+        "net.tavin.dimensionsmod.DimensionsBossModClient"
+      ]
+	},
+	"mixins": [
+		"dimensions-boss-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
